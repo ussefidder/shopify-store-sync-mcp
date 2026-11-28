@@ -48,7 +48,10 @@ SHOPIFY_STORES_FILE=/absolute/path/to/stores.json npx -y shopify-store-sync-mcp 
 
 ## Step 3: add the server to the MCP settings
 
-For Cline, add this to `cline_mcp_settings.json`, using the absolute path of the file from step 2:
+For Cline, add this to `cline_mcp_settings.json`, using the absolute path of the file from step 2. Where that file is:
+
+- Cline CLI: `~/.cline/data/settings/cline_mcp_settings.json` (create it if it doesn't exist; restart `cline` afterwards).
+- Cline in VS Code: open the MCP Servers panel and click **Configure MCP Servers**, which opens the file.
 
 ```json
 {
